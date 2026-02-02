@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <title>Discussion</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="gradient-page">
+
+<header>
+  <nav class="navbar">
+    <div class="nav-left">
+      <a href="index.html" class="main-title">human & feelings</a>
+    </div>
+    <div class="nav-right">
+      <a href="pain.html">Pain</a>
+      <a href="waiting.html">Waitting</a>
+      <a href="hope.html">Hope</a>
+      <a href="discussion.html" class="active">The END</a>
+    </div>
+  </nav>
+</header>
+
+<!-- section -->
+<section class="content">
+
+<main>
+
+  <h2>الفن مرآة لمشاعر الإنسان</h2>
+
+  <!-- div -->
+  <div class="intro-box">
+    <p>
+      الفن وسيلة للتعبير عن المشاعر الداخلية لكل إنسان،
+      ويختلف فهم كل لوحة حسب التجربة الشخصية،
+      فكل متلقٍ يرى العمل الفني من زاويته الخاصة.
+    </p>
+  </div>
+
+  <!-- ul + li -->
+  <h3>لماذا يختلف تأثير الفن من شخص لآخر؟</h3>
+  <ul>
+    <li>اختلاف التجارب الحياتية</li>
+    <li>الحالة النفسية</li>
+    <li>الخلفية الثقافية</li>
+  </ul>
+
+  <!-- table -->
+  <table border="1" style="width:100%; border-collapse:collapse; margin-top:20px;">
+    <tr>
+      <th>المشاعر</th>
+      <th>تأثير الفن</th>
+    </tr>
+    <tr>
+      <td>الألم</td>
+      <td>التنفيس والتعبير</td>
+    </tr>
+    <tr>
+      <td>الانتظار</td>
+      <td>التأمل والصبر</td>
+    </tr>
+    <tr>
+      <td>الأمل</td>
+      <td>الدعم والاستمرار</td>
+    </tr>
+  </table>
+
+  <!-- form + input -->
+  <h3>شاركنا رأيك</h3>
+  <form>
+    <label>ما رأيك في العلاقة بين الإنسان والفن؟</label><br><br>
+    <input type="text" id="commentBox" placeholder="اكتب رأيك هنا">
+    <br><br>
+    <button type="button" onclick="addComment()">إرسال</button>
+  </form>
+
+  <!-- div لعرض الآراء -->
+  <div id="commentsSection"></div>
+
+</main>
+
+</section>
+
+<script src="script.js"></script>
+
+</body>
+</html>
